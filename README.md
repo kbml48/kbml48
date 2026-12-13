@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @kbml48
 - 👀 I’m interested in new technologies 
-- 🌱 I’m continuously learning clean code and modern best practices
+- 🌱 I’m continuously learning clean code, system design and modern best practices
 - 💞️ I’m looking to collaborate on web projects that are impactful
 - 📫 How to reach me :: inbox me to my mail voarynantenaina@gmail.com
 
